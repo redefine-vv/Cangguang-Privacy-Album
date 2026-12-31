@@ -1,0 +1,22 @@
+name: Attach verified APK to v1.13
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/release.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v1.13
+          persist-credentials: false
+      - name: Verify signed package and upload release assets
+        working-directory: downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c SHA256SUMS
+          gh release upload v1.13 Cangguang-1.13.apk SHA256SUMS --repo "$GITHUB_REPOSITORY"
