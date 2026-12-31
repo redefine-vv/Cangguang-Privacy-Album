@@ -1,6 +1,6 @@
 # 藏光相册 · Android 隐私相册
 
-[**下载 APK**](https://raw.githubusercontent.com/redefine-vv/Cangguang-Privacy-Album/main/downloads/Cangguang-1.13.apk) · [全部版本](https://github.com/redefine-vv/Cangguang-Privacy-Album/releases)
+[**下载 APK**](https://github.com/redefine-vv/Cangguang-Privacy-Album/releases/download/v1.13/Cangguang-1.13.apk) · [全部版本](https://github.com/redefine-vv/Cangguang-Privacy-Album/releases)
 
 藏光是一款离线的安卓私密相册，支持照片加密、视频加密和密码锁。无需注册账号，应用不申请联网权限。
 
